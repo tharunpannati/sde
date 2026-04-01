@@ -1,1 +1,4 @@
-Hello World
+Hello Worldgit 
+
+git config --global user.name "Tharun Pannati"
+git config --global user.email "tharunpannati@gmail.com"
